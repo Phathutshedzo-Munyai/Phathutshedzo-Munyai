@@ -10,7 +10,7 @@ Through academic research and hands-on development, I continuously refine my pro
 
 **University of the Western Cape**  
 BSc (Hons) in Computer Science  
-2026 – Present  
+2026 – 2026
 
 **University of the Western Cape**  
 Bachelor of Science in Computer Science  
