@@ -10,7 +10,7 @@ Through academic research and hands-on development, I continuously refine my pro
 
 * 🌍  I'm based in Limpopo
 * ✉️  You can contact me at [phathuevans03@gmail.com](mailto:phathuevans03@gmail.com)
-* 🧠  I'm currently learning I'm currently learning system design and data engineering with Python, SQL and AWS
+* 🧠  I'm currently learning system design and data engineering with Python, SQL and AWS
 * 👥  I'm looking to collaborate on I'm open to collaborating on data projects, dashboards and open-source tools for South African problems
 * 💬  Ask me about Fun fact: By day I write code. By night... I'm secretly Spider-Man 🕷️ (don't tell anyone)
 
