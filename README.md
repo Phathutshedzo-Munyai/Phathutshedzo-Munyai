@@ -1,84 +1,28 @@
-## A. Personal Introduction
+Hi 👋 My name is Phathutshedzo Evans Munyai
+===========================================
 
-Hi, I'm Phathutshedzo Evans Munyai.
+Graduate Software developer
+---------------------------
 
-I am a BSc (Hons) Computer Science student at the University of the Western Cape with a strong focus on Software Development, Artificial Intelligence, and Machine Learning. My passion lies in building intelligent and practical systems that solve real-world problems. I am particularly interested in applying AI and data-driven approaches to impactful challenges, including public safety, predictive systems, and scalable software solutions.
+I am a BSc (Hons) Computer Science graduate at the University of the Western Cape with a strong focus on Software Development, Artificial Intelligence, and Machine Learning. My passion lies in building intelligent and practical systems that solve real-world problems. I am particularly interested in applying AI and data-driven approaches to impactful challenges, including public safety, predictive systems, and scalable software solutions.
 
 Through academic research and hands-on development, I continuously refine my problem-solving, analytical thinking, and system design skills. I am driven by growth, innovation, and the desire to contribute meaningfully to South Africa’s technological advancement. My long-term goal is to become a highly skilled Software Engineer and AI specialist, developing solutions that create measurable social and economic impact.
 
-## B. Education
+* 🌍  I'm based in Limpopo
+* ✉️  You can contact me at [phathuevans03@gmail.com](mailto:phathuevans03@gmail.com)
+* 🧠  I'm currently learning I'm currently learning system design and data engineering with Python, SQL and AWS
+* 👥  I'm looking to collaborate on I'm open to collaborating on data projects, dashboards and open-source tools for South African problems
+* 💬  Ask me about Fun fact: By day I write code. By night... I'm secretly Spider-Man 🕷️ (don't tell anyone)
 
-**University of the Western Cape**  
-BSc (Hons) in Computer Science  
-2026 – 2026
+<p align="left">
+<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" alt="Java" title="Java" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" alt="NextJs" title="NextJs" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="TailwindCSS" title="TailwindCSS" width="36" height="36" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" title="NodeJS" width="36" height="36" /></a><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" alt="Fast API" title="Fast API" width="36" height="36" /></a><a href="https://supabase.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" alt="Supabase" title="Supabase" width="36" height="36" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="36" height="36" /></a>
+</p>
 
-**University of the Western Cape**  
-Bachelor of Science in Computer Science  
-2023– 2025  
+### Socials
 
-Relevant Coursework:
-- Artificial Intelligence
-- Computer Networks
-- Data Structures & Algorithms
-- Software Engineering
-- Operating Systems
-- Database Systems
-##  C. Skills & Interests
+<p align="left"> <a href="https://www.github.com/Phathutshedzo-Munyai" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.linkedin.com/in/phathutshedzo-evans-munyai" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
+<a href="https://www.github.com/Phathutshedzo-Munyai" target="_blank" rel="noreferrer"><img
+src="https://img.shields.io/github/followers/Phathutshedzo-Munyai?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
+### Badges
 
-### Technical Skills
-- Programming: Python, Java
-- Web Development: HTML, CSS, React Native
-- Networking: TCP/UDP Socket Programming, Client-Server Systems
-- Databases: MySQL
-- Tools: Git, GitHub
-- Machine Learning Fundamentals
-
-### Soft Skills
-- Problem-solving
-- Analytical thinking
-- Teamwork & collaboration
-- Time management
-- Continuous learning mindset
-
-###  Academic & Professional Interests
-- Artificial Intelligence & Machine Learning
-- Predictive Systems & Public Safety Analytics
-- Software Engineering & System Design
-- Networking & Distributed Systems
-- IoT-based Solutions
-## D. Projects & Competitions
-
-- Wireless Buzzer Activation System  
-As part of a collaborative engineering team, I contributed to the development of a client-server based wireless buzzer system using TCP socket programming on Raspberry Pi. The project focused on establishing robust, real-time communication between devices over a network. In my specific role of System Design & Network Implementation, I was responsible for architecting the network topology and coding the socket layer to guarantee low latency and high reliability during data transmission.
-
-- Probability & Simulation Project  
-Group Research Project: Evaluating Interval-Based Black-Scholes Models  
-As part of a quantitative research team, I contributed to a mathematical analysis project focused on evaluating the accuracy of interval-based Black-Scholes models for option pricing. Our work involved building Python-based simulations to model stochastic processes and analyze probability distributions. In my specific role of Quantitative Analysis & Simulation, I was responsible for coding the simulation engine and applying numerical approximation techniques to test the model's predictive power against real-world inspired scenarios
-
-- Academic Software Development Projects  
-Collaborated in team-based software development projects during undergraduate studies.  
-Applied Agile principles, version control (Git), and modular system design.
-
-## E. Publications
-
-No publications yet.
-
-## F. Affiliations & Memberships
-
-- Computer Science Student, University of the Western Cape
-- Active GitHub contributor
-- Technology & AI Research Enthusiast
-- Open to collaboration on AI, Networking, and Software Engineering projects
-
-##  Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/phathutshedzo-evans-munyai-a7b6b828a)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Phathutshedzo-Munyai)
-
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:phathuevans03@gmail,com)
-
-
-
-
-
+<a href="https://github.com/Phathutshedzo-Munyai" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Phathutshedzo-Munyai&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
