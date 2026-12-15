@@ -76,7 +76,7 @@ No publications yet.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Phathutshedzo-Munyai)
 
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:4363258@myuwc.ac.za)
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:phathuevans03@gmail,com)
 
 
 
